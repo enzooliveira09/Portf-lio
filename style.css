@@ -1,0 +1,530 @@
+body {
+    margin: 0;
+    height: 3000px;
+    overflow-x: hidden;
+    background-color: #BEB97D;
+    scroll-behavior: smooth;
+    transition: 0.3s;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+#cabecalho {
+    background-color: #d9ad4f52;
+    width: 1600px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#darkmode {
+    width: 100px;
+    height: 40px;
+    background-color: #534f39;
+    border-radius: 30px;
+}
+
+#sol {
+    width: 32px;
+    height: 32px;
+    margin-top: 4px;
+    margin-left: 5px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+#lua {
+    width: 32px;
+    height: 32px;
+    margin-top: 4px;
+    right: 85px;
+    transition: 0.3s;
+    cursor: pointer;
+    position: absolute;
+    opacity: 0;
+}
+
+#checkbox:checked ~ #cabecalho #darkmode #lua{
+    right: 27px;
+    transition: 0.3s;
+    opacity: 1;
+}
+
+#checkbox {
+    position: absolute;
+    position: fixed;
+    opacity: 0;
+    pointer-events: none;
+}
+
+
+#checkbox:checked ~ #cabecalho #darkmode #sol{
+    margin-left: 63px;
+    transition: 0.3s;
+}
+
+#enzoOliveira {
+    color: #403F1F;
+    font-family: "Jost", sans-serif;
+    font-weight: 700;
+    font-style: italic;
+    font-size: larger;
+    margin-right: 600px;
+}
+
+#abas {
+    color: #403F1F;
+    font-family: "Jost", sans-serif;
+    font-weight: 700;
+    font-style: italic;
+    font-size: larger;
+    margin-right: 50px;
+}
+
+#quadradoImg {
+    background-color: white;
+    width: 420px;
+    height: 365px;
+    border-radius: 30px;
+    border: solid 8px #DBCB6B;
+    position: absolute;
+    left: 1000px;
+    top: 200px;
+    background-image: url(foto.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    opacity: 0;
+    animation: aparecer 1.7s;
+    animation-fill-mode: forwards;
+}
+
+@keyframes aparecer {
+    5% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 1;
+        left: 920px;
+    }
+}
+
+#oiEnzo {
+    margin-top: 150px;
+    opacity: 0;
+    animation: aparecer 3s;
+    animation-fill-mode: forwards;
+    margin-left: -60px;
+    animation: aparecerTexto 1.7s;
+    animation-fill-mode: forwards;
+}
+
+@keyframes aparecerTexto {
+    5% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 1;
+        margin-left: 40px;
+    }
+
+}
+
+#oiSou {
+
+    white-space: nowrap;
+    overflow: hidden;
+    color: #373737;
+    font-family: "Jost", sans-serif;
+    font-weight: 700;
+    font-size: 55px;
+    margin-left: 160px;
+    font-style: italic;
+}
+
+
+
+#enzoSantosDeOliveira {
+    color: #8C8700;
+    font-family: "Jost", sans-serif;
+    font-weight: 700;
+    font-style: italic;
+    font-size: 55px;
+    margin-right: 600px;
+    margin-left: 160px;
+}
+
+#deOliveira {
+    margin-left: 160px;
+}
+
+#devFullStack {
+    color: #373737;
+    font-family: "Jost", sans-serif;
+    font-weight: 700;
+    font-size: 33px;
+    font-style: italic;
+    margin-left: 160px;
+    margin-top: 45px;
+}
+
+#conhecaMais {
+    color: #373737;
+    font-family: "Jost", sans-serif;
+    font-weight: 700;
+    font-size: 25px;
+}
+
+#sobreMimText {
+    color: #746B37;
+    font-family: "Jost", sans-serif;
+    font-weight: 700;
+    font-size: 25px;
+}
+
+#readjustConhecaMais {
+    padding-left: 160px;
+}
+
+#circleArrow {
+    background-color: #FFFF00;
+    width: 44px;
+    height: 39px;
+    border-radius: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 320px;
+    margin-top: 10px;
+}
+
+#arrowUp {
+    width: 24px;
+    height: 24px;
+}
+
+#mainBody {
+    height: 3200px;
+    background-color: #FFFAD7;
+    margin-top: 172px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    scroll-behavior: smooth;
+}
+
+#sobreMimTitle {
+    color: #746B37;
+    font-family: "Jost", sans-serif;
+    font-weight: 700;
+    font-size: 35px;
+    font-style: italic;
+    display: flex;
+    justify-content: center;
+    padding-top: 30px;
+}
+
+#line1 {
+    width: 300px;
+    border: solid 1px #FFC300;
+}
+
+#line1Readjust {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+#rectangleSobre {
+    width: 870px;
+    height: 470px;
+    background-color: #FFEDA6;
+    border-radius: 15px;
+    margin-top: 10px;
+}
+
+#bio {
+    color: #4C4C4C;
+    font-family: "Jost", sans-serif;
+    font-weight: 700;
+    font-size: 19px;
+    font-style: italic;
+}
+
+#readjustBio {
+    text-align: center;
+    margin-top: 15px;
+}
+
+#lineHabilidades {
+    width: 300px;
+    border: solid 1px #FFC300;
+    position: absolute;
+    margin-top: 635px;
+}
+
+#textHabilidades {
+    color: #746B37;
+    font-family: "Jost", sans-serif;
+    font-weight: 700;
+    font-style: italic;
+    font-size: 35px;
+    margin-top: 70px;
+}
+
+#twoLinesHabilidades {
+    width: 900px;
+    height: 400px;
+    margin-top: 40px;
+    border-left: 3px solid #FFC300;
+    border-right: 3px solid #FFC300;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: center;
+}
+
+#devsEnzo {
+    width: 201px;
+    height: 133px;
+    background-color: #C09D64;
+    border-radius: 30px;
+    margin-left: 50px;
+    font-family: "Jost", sans-serif;
+    font-weight: bold;
+    font-size: x-large;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#readjustDev {
+
+    margin-top: 20px;
+}
+
+#lineProjetos {
+    width: 300px;
+    border: solid 1px #FFC300;
+    position: absolute;
+    margin-top: 1200px;
+}
+
+#mainProjetos {
+    width: 1300px;
+    height: 1200px;
+    margin-top: 80px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    place-items: center;
+}
+
+#imagem1Projetos {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    font-family: "Jost", sans-serif;
+    font-weight: bold;
+    font-style: italic;
+    color: #746B37;
+    align-items: center;
+}
+
+#imagem4Projetos {
+    grid-column-start: 2;
+    font-family: "Jost", sans-serif;
+    text-align: center;
+    font-weight: bold;
+    font-style: italic;
+    color: #746B37;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#nomeProjeto1 {
+    margin-top: 20px;
+}
+
+#btnGitHub {
+    width: 221px;
+    height: 71px;
+    border-radius: 40px;
+    border: 2px solid #256AFF;
+    color: #3960F9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: large;
+    margin: 20px;
+    cursor: pointer;
+}
+
+#imgGitHub {
+    margin-right: 18px;
+}
+
+a {
+    text-decoration: none;
+}
+
+#lineContato {
+    width: 300px;
+    border: solid 1px #FFC300;
+    position: absolute;
+    margin-top: 2590px;
+}
+
+#twoLinesContato {
+    width: 900px;
+    height: 400px;
+    margin-top: 40px;
+    border-left: 3px solid #FFC300;
+    border-right: 3px solid #FFC300;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: center;
+    place-items: center;
+}
+
+#contatos {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+}
+
+#email {
+    width: 72px;
+    height: 72px;
+}
+
+#textContatoMain {
+    font-size: 30px;
+    font-family: "Jost", sans-serif;
+    font-weight: bold;
+    font-style: italic;
+}
+
+#textContatoResults {
+    font-size: 20px;
+    font-family: "Jost", sans-serif;
+    font-style: italic;
+}
+
+.darkmode
+{
+    background-color: #2b2b2b;
+    transition: 0.3s;
+}
+
+.darkmode #cabecalho
+{
+    background-color: #a7a7a7;
+}
+
+.darkmode #oiSou{
+    color: #a7a7a7;
+}
+
+.darkmode #enzoSantosDeOliveira{
+    color: #ffbb00;
+}
+
+.darkmode #devFullStack{
+    color: #a7a7a7;
+}
+
+.darkmode #conhecaMais{
+    color: #a7a7a7;
+}
+
+.darkmode #sobreMimText
+{
+    color: #ffbb00;
+}
+
+.darkmode #circleArrow
+{
+    background-color: #ffbb00;
+}
+
+.darkmode #mainBody{
+    background-color: #807e7e;
+}
+
+.darkmode #rectangleSobre
+{
+    background-color: #2b2b2b;
+}
+
+.darkmode #sobreMimTitle
+{
+    color: #ffbb00;
+}
+
+.darkmode #line1{
+    border: solid 1px #ffbb00;
+}
+
+.darkmode #bio{
+    color: #a7a7a7;
+}
+
+.darkmode #textHabilidades{
+   color: #ffbb00;
+}
+
+.darkmode #lineHabilidades{
+    border: solid 1px #FFbb00;
+}
+
+.darkmode #twoLinesHabilidades{
+    border-left: 3px solid #FFbb00;
+    border-right: 3px solid #FFbb00;
+}
+
+.darkmode #devsEnzo
+{
+    background-color: #e29a2d;
+    color: #ffffff;
+}
+
+.darkmode #lineProjetos{
+    border: solid 1px #FFbb00;
+}
+
+.darkmode #nomeProjeto1{
+    color: #ffbb00;
+}
+
+.darkmode #btnGitHub
+{
+    border: 2px solid #263c6d;
+    color: #263c6d;
+}
+
+.darkmode #lineContato{
+    border: solid 1px #FFbb00;
+}
+
+.darkmode #twoLinesContato{
+    border-left: 3px solid #FFbb00;
+    border-right: 3px solid #FFbb00;
+}
+
+.darkmode #textContatoMain{
+    color: #ffffff;
+}
+
+.darkmode #textContatoResults{
+    color: #ffffff;
+}
+
+.darkmode #quadradoImg{
+    background-color: #746B37;
+}
+
